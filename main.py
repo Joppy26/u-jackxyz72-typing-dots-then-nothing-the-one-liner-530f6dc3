@@ -9,8 +9,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Three minutes of typing, then nothing, and my coffee went cold "
-    "twice today; even my wifi router commits harder than that."
+    "You typed for three minutes, sent nothing, my coffee went cold "
+    "twice today; even autocorrect eventually commits to something."
 )
 
 

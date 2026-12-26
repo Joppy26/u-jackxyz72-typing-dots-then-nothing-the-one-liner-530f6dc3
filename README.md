@@ -7,11 +7,11 @@
 Bounty: [Typing Dots, Then Nothing: The One-Liner Contest](https://make.fun/bounty/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
 
 A deterministic, standard-library-only Python program that writes a single
-one-liner (121 characters, within the 140-character limit) about watching
+one-liner (125 characters, within the 140-character limit) about watching
 typing dots appear and then vanish with no message. The line carries one
 small personal detail from the writer's day: coffee that went cold twice.
 
-> Three minutes of typing, then nothing, and my coffee went cold twice today; even my wifi router commits harder than that.
+> You typed for three minutes, sent nothing, my coffee went cold twice today; even autocorrect eventually commits to something.
 
 ## Run
 
